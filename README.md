@@ -1,4 +1,4 @@
-# MLIR functional decomposition notebook
+# Torch functional decomposition notebook
 
 This is a repo that demonstrates decomposition of complex functions into their simpler constituent functions.
 
